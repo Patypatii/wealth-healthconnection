@@ -25,7 +25,7 @@ project/
 │   └── income_bracket_summary.csv        # Final statistical table
 │
 ├── presentation/
-│   └── presentation_slides.md             # Project presentation
+│   └── presentation.pptx             # Project presentation
 │
 ├── docs/
 │   └── data_source_description.md         # API Metadata
